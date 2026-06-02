@@ -1,0 +1,10 @@
+{
+  "run_id": "20260519_102214",
+  "started_at": "2026-05-19T10:22:14",
+  "argv": [
+    "train_ternary.py",
+    "--config",
+    "config_ternary_new.json"
+  ],
+  "cv_mode": true
+}

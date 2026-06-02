@@ -1,0 +1,15 @@
+{
+  "task": "binary",
+  "data_root": "../features",
+  "text_specific_npy": "../features/descriptions_embeddings_with_ids.npy",
+  "text_independent_npy": "../features/scale_independent.npy",
+  "imu_test_path": "../IMU_test",
+  "hidden_dim": 128,
+  "dropout": 0.5,
+  "num_attn_heads": 2,
+  "target_t": 512,
+  "gait_dim": 9,
+  "batch_size": 8,
+  "normalize": true,
+  "test_checkpoint": "checkpoints/binary_best_combined.pt"
+}

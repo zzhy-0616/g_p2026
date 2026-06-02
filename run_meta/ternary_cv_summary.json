@@ -1,0 +1,82 @@
+{
+  "n_folds": 5,
+  "folds": [
+    {
+      "fold": 1,
+      "train_size": 69,
+      "val_size": 18,
+      "best_epoch": 17,
+      "selection_metric": "combined",
+      "best_selection_score": 1.415471170595493,
+      "best_val_f1": 0.571604938271605,
+      "best_val_kappa": 0.33333333333333337,
+      "best_val_ccc": 0.5286124233402218,
+      "checkpoint_dir": "../logs/runs/20260519_102214/fold_1/checkpoints",
+      "best_checkpoint": "../logs/runs/20260519_102214/fold_1/checkpoints/best.pt"
+    },
+    {
+      "fold": 2,
+      "train_size": 69,
+      "val_size": 18,
+      "best_epoch": 16,
+      "selection_metric": "combined",
+      "best_selection_score": 1.3960935362614948,
+      "best_val_f1": 0.6222222222222222,
+      "best_val_kappa": 0.423076923076923,
+      "best_val_ccc": 0.3507943909623494,
+      "checkpoint_dir": "checkpoints",
+      "best_checkpoint": "checkpoints/ternary_best.pt"
+    },
+    {
+      "fold": 3,
+      "train_size": 70,
+      "val_size": 17,
+      "best_epoch": 20,
+      "selection_metric": "combined",
+      "best_selection_score": 0.21760660937856074,
+      "best_val_f1": 0.3333333333333333,
+      "best_val_kappa": -0.011904761904761862,
+      "best_val_ccc": 0.003323649438162349,
+      "checkpoint_dir": "../logs/runs/20260519_102214/fold_3/checkpoints",
+      "best_checkpoint": "../logs/runs/20260519_102214/fold_3/checkpoints/best.pt"
+    },
+    {
+      "fold": 4,
+      "train_size": 70,
+      "val_size": 17,
+      "best_epoch": 42,
+      "selection_metric": "combined",
+      "best_selection_score": 0.8367512050212472,
+      "best_val_f1": 0.562962962962963,
+      "best_val_kappa": 0.5048543689320388,
+      "best_val_ccc": 0.20562625286462377,
+      "checkpoint_dir": "../logs/runs/20260519_102214/fold_4/checkpoints",
+      "best_checkpoint": "../logs/runs/20260519_102214/fold_4/checkpoints/best.pt"
+    },
+    {
+      "fold": 5,
+      "train_size": 70,
+      "val_size": 17,
+      "best_epoch": 30,
+      "selection_metric": "combined",
+      "best_selection_score": 0.5883560384325883,
+      "best_val_f1": 0.36752136752136755,
+      "best_val_kappa": 0.08461538461538454,
+      "best_val_ccc": 0.19832983081564967,
+      "checkpoint_dir": "../logs/runs/20260519_102214/fold_5/checkpoints",
+      "best_checkpoint": "../logs/runs/20260519_102214/fold_5/checkpoints/best.pt"
+    }
+  ],
+  "mean": {
+    "best_val_f1": 0.49152896486229825,
+    "best_val_kappa": 0.2667950496105836,
+    "best_val_ccc": 0.2573373094842014,
+    "best_selection_score": 0.8908557119378768
+  },
+  "std": {
+    "best_val_f1": 0.11747293063047295,
+    "best_val_kappa": 0.1981850761117823,
+    "best_val_ccc": 0.17493042553056773,
+    "best_selection_score": 0.46436716999077926
+  }
+}
